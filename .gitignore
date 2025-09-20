@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+
+# Virtual envs (Windows venv layout too)
+venv/
+.venv/
+env/
+ENV/
+Lib/
+Scripts/
+pyvenv.cfg
+.python-version
+
+# Local libs someone accidentally created
+lib/
+
+# Streamlit & builds
+.streamlit/
+build/
+dist/
+*.egg-info/
+
+# Caches / tools
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Logs & temp data (keep if you actually want these)
+*.log
+*.csv
+*.xlsx
+*.db
+*.sqlite
+*.pkl
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+secrets.json
+
+# Your “don’t push” folders
+extra/
+old/
+
+# OS junk
+.DS_Store
+Thumbs.db
